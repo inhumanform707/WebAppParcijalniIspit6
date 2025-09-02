@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebAppParcijalniIspit6", "WebAppParcijalniIspit6\WebAppParcijalniIspit6.csproj", "{DE1BE47C-C3AE-43BE-A9D5-7BF7DC6DE09D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebAppParcijalniIspit6.TestProject", "WebAppParcijalniIspit6.TestProject\WebAppParcijalniIspit6.TestProject.csproj", "{1F57E6E3-73E9-4791-B3DE-AF5C648BC8C4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE1BE47C-C3AE-43BE-A9D5-7BF7DC6DE09D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE1BE47C-C3AE-43BE-A9D5-7BF7DC6DE09D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE1BE47C-C3AE-43BE-A9D5-7BF7DC6DE09D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE1BE47C-C3AE-43BE-A9D5-7BF7DC6DE09D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F57E6E3-73E9-4791-B3DE-AF5C648BC8C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F57E6E3-73E9-4791-B3DE-AF5C648BC8C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F57E6E3-73E9-4791-B3DE-AF5C648BC8C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F57E6E3-73E9-4791-B3DE-AF5C648BC8C4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {670BDB90-8C1B-4632-B2EC-6CF181803E54}
+	EndGlobalSection
+EndGlobal
